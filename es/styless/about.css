@@ -1,0 +1,60 @@
+body {
+  background-color: rgb(194, 197, 197);
+  font-family: sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+main {
+  padding: 20px;
+}
+
+
+footer {
+  background-color: #f1f1f1;
+  padding: 10px;
+  text-align: center;
+}
+
+.about {
+  
+  border-bottom: 1px solid #ccc;
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+}
+
+.photo {
+  text-align: center;
+}
+
+.thead
+{
+  font-size: large;
+}
+
+
+.logo-image {
+  height: 5rem;
+  border: 3px solid #6e726f; 
+  border-radius: 5px; /* Rounded corners */
+  margin: 10px;
+}
+
+.large-image {
+  display: block;
+  margin: 20px auto;
+  width: 800px;
+  
+}
+
+
+td {
+  align-content: start;
+
+  p{
+    margin: 5px;
+    text-align: justify;
+  }
+}
+
+

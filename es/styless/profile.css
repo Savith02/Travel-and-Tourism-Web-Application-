@@ -1,0 +1,148 @@
+
+.body {
+   
+   
+    /* padding-top: 5px; */
+    box-sizing: border-box;
+    background-color: rgb(248, 228, 204);
+  }
+  
+  /* h3{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+     font-weight: bold;  Changed from bolder  
+    color: rgb(21, 52, 80);
+    cursor: pointer;
+    font-size: 30px;
+  } */
+  
+  
+  
+  input {
+    /* width: 50%; Changed from 50% to 100% to occupy full width */
+    font-weight: 500;
+    transition: 0.8s;
+    /* background: transparent; */
+  }
+
+  .button3{
+    text-align: left;
+  }
+  
+  .first  {
+    margin-top: auto;
+    padding-top: 100px;
+    font-family:sans-serif;
+    width: 400px;
+    height: 700px;
+    border: 1px solid;
+    background-color: rgba(122, 122, 122, 0.486);
+    line-height: 50px;
+    /* display: flex; */
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+    border-color: transparent;
+    border-radius: 3px;
+    border-color: rgb(39, 38, 38);
+   
+}
+.img1{
+  height: 5rem;
+  border :3px solid #f9f9f9;
+  border-radius: 5px;
+  margin: 10px;
+  align-items: center;
+}
+.second{
+    margin-top: auto;
+    padding-top: 100px;
+    padding-left: 200px;
+    font-family:sans-serif;
+    width: 400px;
+    height: 700px;
+    border: 1px solid;
+    background-color: rgba(122, 122, 122, 0.486);
+    line-height: 50px;
+    /* display: flex; */
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+    border-color: transparent;
+    border-radius: 3px;
+    border-color: rgb(39, 38, 38); 
+}
+
+.help{
+  margin-top: auto;
+  padding-top: 100px;
+  font-family:sans-serif;
+  width: 300px;
+  height: 700px;
+  border: 1px solid;
+  background-color: rgb(248, 228, 204);
+  line-height: 50px;
+  /* display: flex; */
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  border-color: transparent;
+  
+}
+.help1{
+  margin-top: auto;
+  padding-top: 100px;
+  font-family:sans-serif;
+  width:10px;
+  height: 700px;
+  border: 1px solid;
+  background-color: rgb(248, 228, 204);
+  line-height: 50px;
+  /* display: flex; */
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  border-color: transparent;
+  
+}
+
+
+/* pop up */
+.popup{
+    width: 400px;
+    border-radius: 6px;
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0.1);
+    text-align: center;
+    padding: 0 30px 30px;
+    color: #333;
+    visibility:hidden ;
+    transition:transform 0.4s,top 0.4s;
+}
+
+.open-popup{
+    visibility: visible;
+    top: 50%;
+    transform: translate(-50%, -50%) scale(1);
+}
+
+.popup h2{
+font-size: 38px;
+font-weight: 500;
+margin: 30px 0 10px;
+}
+.popup button{
+    width: 100%;
+    margin-top: 50px;
+    padding: 10px 0;
+    background: #6fd649;
+    
+    border: 0;
+    outline: none;
+    font-size: 18px;
+    border-radius: 4px;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgb(0,0,0,0,2);
+
+} 

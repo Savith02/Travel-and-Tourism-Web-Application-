@@ -1,0 +1,64 @@
+/* start css for head */
+
+*{
+    text-decoration: none;
+  }
+  .nav li a {
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    margin-right: 25px;
+    transition: color 0.3s;
+  }
+  .nav li a:hover {
+    color: orange;
+  }
+  .navbar{
+    background-color: rgb(48, 42, 42);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding-right: 15px;
+    padding-left: 15px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    border-radius: 3px;
+  }
+  .navdiv{
+    display: flex;
+    align-items:center ;
+    justify-content: space-between;
+    width: 100%;
+  }
+
+  .logoo {
+    height: 5rem;
+    border: 3px solid #6e726f; 
+    border-radius: 5px; /* Rounded corners */
+    margin: 10px;
+}
+  .logo a{
+    font-size: 35px ; 
+    font-weight: 600; 
+    color:white;
+  }
+  .li1{
+    list-style:none; 
+    display:inline-block;
+  }
+  .li1 a{
+    color:white;
+    font-size:18px; font-weight:bold; 
+    margin-right:25px;
+  }
+  button{
+    background-color: black; 
+    margin-left: 10px; 
+    border-radius: 10px; padding: 10px;
+    width:100px;
+  }
+  button a{
+    color: white; 
+    font-weight: bold;
+    font-size:15px;
+  }
+  
